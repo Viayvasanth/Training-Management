@@ -1,0 +1,58 @@
+.dashboard {
+    padding: 40px;
+    min-height: 100vh;
+  }
+  
+  .dashboard-title {
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 600;
+    color: black;
+    
+  }
+  
+  .dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    
+  }
+
+  .dash-1{
+    display: flex;
+    gap:50px;
+  }
+  
+  .card {
+    /* background: white; */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .card h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #666;
+  }
+  
+  .card p {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  /* Optional accent colors */
+  .subjects { border: 7px solid rgba(247, 32, 21, 0.952); }
+  .courses  { border: 7px solid  #4caf50; }
+  .batches  { border: 7px solid  #2196f3; }
+  .students { border: 7px solid #ede512; }
+
+
+  

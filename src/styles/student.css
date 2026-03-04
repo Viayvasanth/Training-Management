@@ -1,0 +1,19 @@
+.student-form{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+select{
+    padding: 8px 0px;
+}
+
+.submit-btn{
+    color: white;
+    background-color: green;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}

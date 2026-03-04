@@ -1,0 +1,60 @@
+.Subject{
+    margin-top: 10px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    width:max-content;
+    padding: 5px 4px;
+}
+
+input{
+    padding: 5px;
+    border: none;
+
+}
+
+table,th,td{
+    border: 2px solid rgb(8, 127, 32);
+    padding: 12px;
+    margin-top: 25px;
+    margin-left: 10px;
+}
+
+.label{
+    background-color:aqua;
+}
+
+
+input{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.Delete{
+    color: white;
+    background-color: red;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.Add{
+    color: white;
+    background-color: green;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.subdiv{
+    display: flex;
+    gap:10px;
+    
+}
